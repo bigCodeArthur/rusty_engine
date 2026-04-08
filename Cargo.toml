@@ -1,0 +1,14 @@
+[package]
+name = "rusty_engine"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ash = "0.38"                 # Vulkan API bindings【28†L303-L310】
+ash-window = "0.13"         # Helper to create surfaces (works with winit, SDL)【28†L303-L310】
+winit = "0.30"              # Cross-platform window + event loop【28†L319-L320】
+raw-window-handle = "0.6"   # For creating Vulkan surfaces from windows
+env_logger = "0.11"         # Logging (for debug output)
+log = "0.4"
+cgmath = "0.18"             # Math for matrices/vectors (e.g. orthographic proj)【28†L309-L317】
+image = "0.25"              # Image decoding (e.g. load PNG textures)
